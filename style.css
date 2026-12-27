@@ -1,0 +1,365 @@
+
+/* GENERAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f1e8;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* HEADER */
+.header {
+    background-color: #263f30;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.header h1 {
+    font-size: 38px;
+    margin-bottom: 8px;
+}
+
+/* NAVIGATION */
+.navbar {
+    background-color: #365b43;
+    text-align: center;
+    padding: 16px 10px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #f2b84b;
+}
+
+/* HOME */
+.home {
+    background: linear-gradient(135deg, #263f30, #648568);
+    color: white;
+    min-height: 380px;
+    padding: 75px 12%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.tagline {
+    color: #f2b84b;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.home h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.home p {
+    margin-bottom: 20px;
+}
+
+.hero-ball {
+    font-size: 130px;
+}
+
+.explore-btn {
+    display: inline-block;
+    background-color: #e89b35;
+    color: #263f30;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.explore-btn:hover {
+    background-color: #f2b84b;
+    transform: translateY(-3px);
+}
+
+/* ABOUT */
+.about {
+    padding: 65px 12%;
+    text-align: center;
+    background-color: #f5f1e8;
+}
+
+.about h2,
+.history h2,
+.rules h2,
+.skills h2,
+.importance h2,
+.references h2 {
+    color: #365b43;
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.about p {
+    line-height: 1.9;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+/* HISTORY */
+.history {
+    background-color: #e6e8d9;
+    padding: 65px 8%;
+}
+
+.history-content {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.history-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.history-year {
+    display: block;
+    color: #d68a28;
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.history-card h3 {
+    color: #365b43;
+    margin-bottom: 12px;
+}
+
+/* RULES */
+.rules {
+    padding: 65px 8%;
+}
+
+.rules-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.rule-item {
+    background-color: white;
+    padding: 22px;
+    border-left: 5px solid #e89b35;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.rule-item h3 {
+    color: #365b43;
+    margin-bottom: 8px;
+}
+
+/* SKILLS */
+.skills {
+    background-color: #e6e8d9;
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.section-intro {
+    margin-bottom: 30px;
+}
+
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 18px;
+}
+
+.skill-card {
+    background-color: white;
+    padding: 22px 15px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-7px);
+}
+
+.skill-icon {
+    font-size: 40px;
+    margin-bottom: 12px;
+}
+
+.skill-card h3 {
+    color: #365b43;
+    margin-bottom: 10px;
+}
+
+/* IMPORTANCE */
+.importance {
+    padding: 65px 12%;
+    text-align: center;
+}
+
+.importance p {
+    margin-bottom: 25px;
+}
+
+.benefits-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.benefit {
+    background-color: #365b43;
+    color: white;
+    padding: 15px 22px;
+    border-radius: 25px;
+}
+
+/* REFERENCES */
+.references {
+    background-color: #e6e8d9;
+    padding: 60px 12%;
+}
+
+.references p {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.references ul {
+    max-width: 600px;
+    margin: auto;
+}
+
+.references li {
+    margin-bottom: 18px;
+    padding: 15px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+.references a {
+    display: block;
+    color: #365b43;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+/* FOOTER */
+.footer {
+    background-color: #263f30;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+    line-height: 2;
+}
+
+.footer h3 {
+    color: #f2b84b;
+    margin-bottom: 8px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 900px) {
+    .skills-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .history-content {
+        grid-template-columns: 1fr;
+    }
+
+    .home {
+        padding: 60px 8%;
+    }
+}
+
+@media (max-width: 768px) {
+    .home {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .home h2 {
+        font-size: 29px;
+    }
+
+    .navbar a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    .rules-container {
+        grid-template-columns: 1fr;
+    }
+
+    .skills-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .header h1 {
+        font-size: 28px;
+    }
+
+    .home h2 {
+        font-size: 25px;
+    }
+
+    .hero-ball {
+        font-size: 90px;
+    }
+
+    .skills-container {
+        grid-template-columns: 1fr;
+    }
+
+    .about,
+    .history,
+    .rules,
+    .skills,
+    .importance,
+    .references {
+        padding: 45px 7%;
+    }
+}
